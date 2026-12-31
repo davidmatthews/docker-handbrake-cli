@@ -19,6 +19,7 @@ RUN apt-get update && apt-get install -y \
     meson \
     ninja-build \
     cmake \
+    clang \
     rustc \
     cargo \
     libnuma-dev \
